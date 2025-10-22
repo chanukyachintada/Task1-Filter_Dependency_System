@@ -1,0 +1,21 @@
+.filter-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 300px;
+    margin: 20px auto;
+    font-family: Arial, sans-serif;
+  }
+  
+  .filter-item label {
+    font-weight: bold;
+    margin-bottom: 4px;
+    display: block;
+  }
+  
+  select {
+    width: 100%;
+    padding: 6px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+  }

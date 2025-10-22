@@ -1,0 +1,13 @@
+<div class="filter-container">
+    <div *ngFor="let f of filters" [hidden]="!f.visible" class="filter-item">
+      <label>{{ f.label }}</label>
+      <select
+       
+        [(ngModel)]="f.selectedValue"
+        (change)="onChange(f, f.selectedValue)"
+      >
+        <option value="">-- Select {{ f.label }} --</option>
+        <option *ngFor="let opt of f.options" [value]="opt">{{ opt }}</option>
+      </select>
+    </div>
+  </div>
